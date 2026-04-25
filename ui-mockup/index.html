@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OLX Flow Mockup</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --panel: #ffffff;
+      --line: #d8dde6;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #3b82f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Segoe UI, Arial, sans-serif;
+      background: linear-gradient(180deg, #f8f9fb 0%, #eef1f5 100%);
+      color: var(--text);
+    }
+    .wrap { max-width: 1100px; margin: 32px auto; padding: 0 20px; }
+    h1 { margin: 0 0 8px; font-size: 30px; }
+    .sub { margin: 0 0 24px; color: var(--muted); }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 2px 12px rgba(17, 24, 39, 0.06);
+      min-height: 210px;
+    }
+    .step {
+      display: inline-block;
+      background: #eaf2ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .title { font-size: 19px; margin: 0 0 8px; }
+    .desc { color: var(--muted); font-size: 14px; line-height: 1.4; margin: 0 0 12px; }
+    .mock {
+      border: 1px dashed #c7cfda;
+      border-radius: 10px;
+      padding: 10px;
+      background: #f8fafc;
+      min-height: 90px;
+      font-size: 13px;
+      color: #374151;
+    }
+    .row { display: flex; gap: 10px; margin-top: 8px; }
+    .pill {
+      border: 1px solid #d1d5db;
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-size: 12px;
+      color: #4b5563;
+      background: #fff;
+    }
+    .footer {
+      margin-top: 20px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: #4b5563;
+      font-size: 14px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Sprzedaż AI - OLX Flow</h1>
+    <p class="sub">Biało-szary, intuicyjny proces: od zdjęć produktu do draftu gotowego do publikacji.</p>
+
+    <section class="flow">
+      <article class="card">
+        <span class="step">KROK 1</span>
+        <h2 class="title">Dodaj Produkt</h2>
+        <p class="desc">Wrzuć zdjęcia, wpisz podstawowy opis i stan przedmiotu.</p>
+        <div class="mock">
+          [🖼️] Upuść zdjęcia tutaj<br />
+          [Nazwa produktu] [Stan] [Lata używania]<br />
+          [Czy nowy / leżał i zbierał kurz]
+        </div>
+        <div class="row">
+          <span class="pill">Zdjęcia</span><span class="pill">Opis bazowy</span><span class="pill">Stan</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="step">KROK 2</span>
+        <h2 class="title">Logowanie OLX</h2>
+        <p class="desc">Jednorazowe logowanie i zapis bezpiecznej sesji do automatyzacji.</p>
+        <div class="mock">
+          [🔐] Zaloguj się kontem OLX<br />
+          [✓] Sesja zapisana lokalnie<br />
+          [i] Brak trzymania hasła w kodzie
+        </div>
+        <div class="row">
+          <span class="pill">Playwright</span><span class="pill">Storage State</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="step">KROK 3</span>
+        <h2 class="title">AI Generuje Draft</h2>
+        <p class="desc">AI tworzy marketingowy tytuł, opis i rekomendację ceny z porównaniem rynku.</p>
+        <div class="mock">
+          Tytuł: ...<br />
+          Cena startowa / docelowa / minimum<br />
+          Opis: gotowy pod OLX + USP produktu
+        </div>
+        <div class="row">
+          <span class="pill">OLX-first</span><span class="pill">Benchmark Allegro</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="step">KROK 4</span>
+        <h2 class="title">Autouzupełnienie Formularza</h2>
+        <p class="desc">Skrypt otwiera OLX, wrzuca zdjęcia i wypełnia pola. Ty finalnie zatwierdzasz publikację.</p>
+        <div class="mock">
+          [✓] Tytuł wstawiony<br />
+          [✓] Opis wstawiony<br />
+          [✓] Cena i zdjęcia uzupełnione<br />
+          [👤] Klikasz "Opublikuj"
+        </div>
+        <a class="btn" href="#">Uruchom w trybie draft</a>
+      </article>
+    </section>
+
+    <div class="footer">
+      Flow strony: <strong>Produkt -> Sesja OLX -> Draft AI -> Autouzupełnienie -> Ręczna publikacja</strong>
+    </div>
+  </div>
+</body>
+</html>

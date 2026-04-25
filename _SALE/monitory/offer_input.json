@@ -1,0 +1,28 @@
+{
+  "item_name": "zestaw 2 monitorow: Lenovo ThinkVision T24i-10 + ASUS VE247H z ramieniem dual",
+  "title": "2 monitory Lenovo T24i-10 + ASUS VE247H + ramię dual VESA",
+  "condition": "uzywane, sprawne",
+  "years_used": 4,
+  "selling_mode": "sprzedaz jako komplet (brak podstawek do osobnej sprzedazy)",
+  "defects": [
+    "Lenovo: bardzo cienka pionowa linia przez ekran (martwa kolumna), malo odczuwalna w codziennym uzytkowaniu"
+  ],
+  "included": [
+    "monitor Lenovo ThinkVision T24i-10",
+    "monitor ASUS VE247H",
+    "ramie dual VESA (pajaczek)",
+    "okablowanie widoczne na zdjeciach"
+  ],
+  "notes": [
+    "kupione jako uzywane, uzywane dalej ponad 4 lata",
+    "normalne slady uzytkowania"
+  ],
+  "pickup": "Odbior osobisty preferowany, mozliwosc sprawdzenia na miejscu.",
+  "category_hint": "Elektronika > Komputery > Monitory",
+  "price_recommendation": {
+    "start": 499,
+    "target": 440,
+    "min": 380
+  },
+  "images_dir": "D:\\Cursor_Agent\\sprzedaz_przedmiotow\\_SALE\\monitory"
+}

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Szybka Wystawka - MVP</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <h1>Szybka Wystawka <span class="version">v2</span></h1>
+      <p>Flow 1 -> 2 -> 3 zgodny z mockupem: manual login, draft AI, akceptacja i publikacja polautomatyczna.</p>
+    </header>
+
+    <div id="api-banner" class="api-banner" hidden role="status" aria-live="polite"></div>
+
+    <details class="client-diag">
+      <summary>Diagnoza polaczen API (log klienta)</summary>
+      <p class="hint">Kazde wywolanie fetch do portu 8766 jest tu zapisywane (czas, HTTP, blad). Pelny log serwera: <code>_logs/api_8766_access.log</code>.</p>
+      <pre id="client-diag-log" class="client-diag-log"></pre>
+    </details>
+
+    <section class="stepper" aria-label="Postep krokow">
+      <div class="step on">1. Logowanie Manualne</div>
+      <div class="step on">2. Generowanie Draftu AI</div>
+      <div class="step">3. Publikacja Polautomatyczna</div>
+    </section>
+
+    <section class="grid-3">
+      <article class="panel">
+        <h2>Krok 1: Logowanie Manualne</h2>
+        <div class="login-card">
+          <div>
+            <h3>OLX</h3>
+            <p>Status: <span class="ok" id="olx-status">niepotwierdzony</span></p>
+          </div>
+          <button id="olx-login-btn" type="button">Potwierdz logowanie reczne</button>
+          <button id="olx-check-session-btn" type="button">Uruchom test sesji OLX (headless)</button>
+        </div>
+        <div class="login-card">
+          <div>
+            <h3>Allegro</h3>
+            <p>Status: <span class="warn" id="allegro-status">opcjonalne</span></p>
+          </div>
+          <button id="allegro-login-btn" type="button">Potwierdz logowanie reczne</button>
+        </div>
+        <p class="hint">Aplikacja nie zapisuje hasel. Pracuje w trybie manual login.</p>
+      </article>
+
+      <article class="panel">
+        <h2>Krok 2: Dodaj Zdjecia i Generuj Draft</h2>
+        <form id="draft-form" class="form-grid">
+          <label>Nazwa produktu (opcjonalnie)
+            <input type="text" id="name" placeholder="Opcjonalne. AI wygeneruje profesjonalna nazwe w kroku 3." />
+          </label>
+          <label>Stan
+            <select id="condition">
+              <option value="">auto (wywnioskuj)</option>
+              <option>uzywany</option>
+              <option>nowy</option>
+              <option>lezal i zbieral kurz</option>
+            </select>
+          </label>
+          <label>Czas uzywania (lata)
+            <input type="number" id="years" min="0" max="30" placeholder="auto" />
+          </label>
+          <label>Cena startowa (PLN)
+            <input type="number" id="price" min="1" placeholder="Opcjonalne. AI wyliczy w kroku 3." />
+          </label>
+          <label class="full">Wstępny opis / Wady / uwagi
+            <textarea id="notes" class="field-notes" rows="10" placeholder="Wstęp: do czego służył sprzęt, komplet. Wady: np. cienka linia na matrycy. Uwagi: brak podstawek, montaż na ramieniu itd."></textarea>
+          </label>
+          <label class="full">Lista zdjec (1 linia = 1 plik)
+            <textarea id="photos" rows="4" placeholder="monitor1.jpg&#10;monitor2.jpg"></textarea>
+          </label>
+          <label class="full research-toggle">
+            <input type="checkbox" id="research-toggle" checked />
+            Pelny research przed draftem (OCR zdjec z folderu + szybkie podpowiedzi cen z internetu)
+          </label>
+          <div class="full progress" id="progress-wrap" hidden>
+            <div class="progress-main">
+              <div class="progress-top">
+                <span id="progress-label">Oczekiwanie...</span>
+                <span id="progress-pct">0%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+              </div>
+              <p class="progress-detail" id="progress-detail" hidden></p>
+            </div>
+            <div class="progress-log-wrap">
+              <div class="progress-log-title">Log postepu</div>
+              <pre class="progress-log" id="progress-log" aria-live="polite"></pre>
+            </div>
+            <div class="live-server-debug" id="live-server-debug" hidden>
+              <div class="live-server-debug-head">
+                Serwer 8766 — na zywo
+                <span class="live-server-debug-hint">(co ~1,4 s: status + koncowki logow z _logs/)</span>
+              </div>
+              <pre id="live-server-debug-pre" class="live-server-debug-pre"></pre>
+            </div>
+          </div>
+          <p class="full validation-msg" id="consistency-warning"></p>
+          <button class="full primary" type="submit">Generuj draft AI</button>
+        </form>
+      </article>
+
+      <article class="panel">
+        <h2>Krok 3: Akceptacja Draftu i Publikacja</h2>
+        <div class="summary">
+          <p><strong>Tytul:</strong> <span id="out-title">-</span></p>
+          <p><strong>Cena startowa:</strong> <span id="out-price-start">-</span></p>
+          <p><strong>Zdjecia:</strong> <span id="out-photos">-</span></p>
+          <p><strong>Checklist:</strong></p>
+          <ul id="checklist">
+            <li>[ ] Tytul OK</li>
+            <li>[ ] Opis OK</li>
+            <li>[ ] Cena OK</li>
+            <li>[ ] Zdjecia OK</li>
+          </ul>
+          <p><strong>Opis:</strong></p>
+          <pre id="out-desc">Kliknij "Generuj draft AI".</pre>
+        </div>
+        <div class="actions">
+          <button id="copy" type="button">Kopiuj opis</button>
+          <button id="open-olx" class="primary" type="button">Otworz strone "Dodaj ogloszenie"</button>
+        </div>
+        <div class="seller-archive">
+          <h3>Archiwum sprzedajacego (nie publikuj klientowi)</h3>
+          <p>Ostatnia strategia: docelowa <strong id="seller-target">-</strong>, minimum <strong id="seller-min">-</strong></p>
+          <ul id="seller-archive-list"></ul>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

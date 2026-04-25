@@ -1,0 +1,30 @@
+2026-04-25 21:11:50  [start] 5%  [21:11:50] Start research | D:\Cursor_Agent\sprzedaz_przedmiotow\_SALE\nikon
+2026-04-25 21:11:50  [start] 7%  [21:11:50] Skanuje drzewo katalogow (rglob)... | duzy folder moze chwile trwac
+2026-04-25 21:11:50  [ocr] 18%  [21:11:50] Znaleziono 11 zdjec do OCR (max 25) | 88888888.jpeg, 77777777.jpeg, 6666.jpeg, 5555.jpeg, WhatsApp Image 2026-04-25 at 18.13.40.jpeg ... (+6)
+2026-04-25 21:11:50  [ocr] 18%  [21:11:50] OCR 1/11 (Tesseract)... | 88888888.jpeg
+2026-04-25 21:11:51  [ocr] 21%  [21:11:51] OCR zakonczony: 88888888.jpeg | tekst wyciagniety
+2026-04-25 21:11:51  [ocr] 21%  [21:11:51] OCR 2/11 (Tesseract)... | 77777777.jpeg
+2026-04-25 21:11:52  [ocr] 24%  [21:11:52] OCR zakonczony: 77777777.jpeg | tekst wyciagniety
+2026-04-25 21:11:52  [ocr] 24%  [21:11:52] OCR 3/11 (Tesseract)... | 6666.jpeg
+2026-04-25 21:11:52  [ocr] 28%  [21:11:52] OCR zakonczony: 6666.jpeg | tekst wyciagniety
+2026-04-25 21:11:52  [ocr] 28%  [21:11:52] OCR 4/11 (Tesseract)... | 5555.jpeg
+2026-04-25 21:11:53  [ocr] 31%  [21:11:53] OCR zakonczony: 5555.jpeg | tekst wyciagniety
+2026-04-25 21:11:53  [ocr] 31%  [21:11:53] OCR 5/11 (Tesseract)... | WhatsApp Image 2026-04-25 at 18.13.40.jpeg
+2026-04-25 21:11:54  [ocr] 35%  [21:11:54] OCR zakonczony: WhatsApp Image 2026-04-25 at 18.13.40.jpeg | tekst wyciagniety
+2026-04-25 21:11:54  [ocr] 35%  [21:11:54] OCR 6/11 (Tesseract)... | 4444444.jpeg
+2026-04-25 21:11:54  [ocr] 38%  [21:11:54] OCR zakonczony: 4444444.jpeg | tekst wyciagniety
+2026-04-25 21:11:54  [ocr] 38%  [21:11:54] OCR 7/11 (Tesseract)... | 1111.jpeg
+2026-04-25 21:11:55  [ocr] 42%  [21:11:55] OCR zakonczony: 1111.jpeg | tekst wyciagniety
+2026-04-25 21:11:55  [ocr] 42%  [21:11:55] OCR 8/11 (Tesseract)... | WhatsApp Image 2026-04-25 at 18.09.18.jpeg
+2026-04-25 21:11:57  [ocr] 45%  [21:11:57] OCR zakonczony: WhatsApp Image 2026-04-25 at 18.09.18.jpeg | tekst wyciagniety
+2026-04-25 21:11:57  [ocr] 45%  [21:11:57] OCR 9/11 (Tesseract)... | 8888.jpeg
+2026-04-25 21:11:57  [ocr] 49%  [21:11:57] OCR zakonczony: 8888.jpeg | tekst wyciagniety
+2026-04-25 21:11:57  [ocr] 49%  [21:11:57] OCR 10/11 (Tesseract)... | nikjon obiektyw.jpg
+2026-04-25 21:11:58  [ocr] 52%  [21:11:58] OCR zakonczony: nikjon obiektyw.jpg | tekst wyciagniety
+2026-04-25 21:11:58  [ocr] 52%  [21:11:58] OCR 11/11 (Tesseract)... | nikon plus dodatki.jpg
+2026-04-25 21:11:59  [ocr] 56%  [21:11:59] OCR zakonczony: nikon plus dodatki.jpg | tekst wyciagniety
+2026-04-25 21:11:59  [parse] 56%  [21:11:59] Parsuje modele i kwoty z OCR + notatek | body=Nikon D7200 lens=AF-S VR Micro-NIKKOR 105mm f/2.8G IF-ED suma=17154.0
+2026-04-25 21:11:59  [web] 60%  [21:11:59] Szukam porownywalnych ofert (OLX/Allegro, best-effort)... | pobieranie HTML moze trwac ~25s na zapytanie
+2026-04-25 21:11:59  [web] 71%  [21:11:59] Zapytanie 1/2 (DDG HTML) | site:olx.pl Nikon D7200 AF-S VR Micro-NIKKOR 105mm f/2.8G IF-ED 105mm używany
+2026-04-25 21:11:59  [web] 80%  [21:11:59] Zapytanie 2/2 (DDG HTML) | site:allegro.pl Nikon D7200 AF-S VR Micro-NIKKOR 105mm f/2.8G IF-ED 105mm używany
+2026-04-25 21:12:00  [finalize] 99%  [21:12:00] Zapisuje wynik JSON... | enriched_latest.json

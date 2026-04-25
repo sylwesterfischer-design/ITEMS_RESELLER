@@ -1,0 +1,25 @@
+{
+  "section": "AI Agents",
+  "items": [
+    {
+      "name": "Dashboard",
+      "script": "run_ai_agents_dashboard.bat",
+      "description": "Otwiera panel MVP (zakladka Dashboard)."
+    },
+    {
+      "name": "Budget",
+      "script": "run_ai_agents_budget.bat",
+      "description": "Placeholder pod modul budzetowy."
+    },
+    {
+      "name": "Szybka Wystawka",
+      "script": "run_ai_agents_szybka_wystawka.bat",
+      "description": "Uruchamia MVP asystenta AI do draftow OLX."
+    },
+    {
+      "name": "Wedding Planner",
+      "script": "run_ai_agents_wedding_planner.bat",
+      "description": "Uruchamia aplikacje Wedding Planner."
+    }
+  ]
+}

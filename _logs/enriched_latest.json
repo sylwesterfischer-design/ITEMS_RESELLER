@@ -1,0 +1,14 @@
+{
+  "folder": "D:\\Cursor_Agent\\sprzedaz_przedmiotow\\_SALE\\nikon",
+  "models": {
+    "nikon_body": "Nikon D7200",
+    "lens": "AF-S VR Micro-NIKKOR 105mm f/2.8G IF-ED"
+  },
+  "purchase_sum_pln": 17154.0,
+  "median_hint_pln": null,
+  "recommended_start_pln": 11665,
+  "notes_for_seller": [
+    "Brak czytelnych cen z szybkiego podglądu wyszukiwania.",
+    "Brak mediany rynkowej; start z deprecjacji kwot z OCR (suma ~17154.00 PLN * 0.68) -> 11665 PLN."
+  ]
+}

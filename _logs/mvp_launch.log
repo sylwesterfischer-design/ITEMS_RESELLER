@@ -1,0 +1,133 @@
+﻿2026-04-25 18:51:07  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 18:51:07  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 18:51:07  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 18:51:07  Startuje local_offer_api.py na 8766
+2026-04-25 18:51:07  API PID=23628
+2026-04-25 18:51:33  WARN: port 8766 nie nasluchuje po 25s (research moze nie dzialac). Logi: D:\Cursor_Agent\sprzedaz_przedmiotow\_logs\api_8766.stderr.log
+2026-04-25 18:51:33  Gotowe. Otwieram przegladarke.
+2026-04-25 18:51:48  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 18:51:48  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 18:51:49  Startuje http.server na 8765, katalog=D:\Cursor_Agent\sprzedaz_przedmiotow\apps\szybka-wystawka-mvp
+2026-04-25 18:51:49  http.server PID=15380
+2026-04-25 18:51:49  Port 8765 OK (nasluch).
+2026-04-25 18:51:50  Startuje local_offer_api.py na 8766
+2026-04-25 18:51:50  API PID=50740
+2026-04-25 18:52:15  WARN: port 8766 nie nasluchuje po 25s (research moze nie dzialac). Logi: D:\Cursor_Agent\sprzedaz_przedmiotow\_logs\api_8766.stderr.log
+2026-04-25 18:52:15  Gotowe. Otwieram przegladarke.
+2026-04-25 19:03:18  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 19:03:18  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 19:03:18  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 19:03:19  WARN: brak zaleznosci Python dla API (np. pip install -r automation\\requirements.txt). Pomijam start na 8766.
+2026-04-25 19:03:19  WARN: API research wylaczone (zaleznosci).
+2026-04-25 19:03:19  Gotowe. Otwieram przegladarke.
+2026-04-25 19:03:32  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 19:03:32  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 19:03:32  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 19:03:33  WARN: brak zaleznosci Python dla API (np. pip install -r automation\\requirements.txt). Pomijam start na 8766.
+2026-04-25 19:03:33  WARN: API research wylaczone (zaleznosci).
+2026-04-25 19:03:33  Gotowe. Otwieram przegladarke.
+2026-04-25 19:07:06  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 19:07:06  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 19:07:06  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 19:07:07  Startuje local_offer_api.py na 8766
+2026-04-25 19:07:07  API PID=34012
+2026-04-25 19:07:07  Port 8766 OK (nasluch).
+2026-04-25 19:07:07  Gotowe. Otwieram przegladarke.
+2026-04-25 19:08:49  === start_mvp_servers Root=d:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 19:08:50  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 19:08:50  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 19:08:50  Startuje local_offer_api.py na 8766
+2026-04-25 19:08:50  API PID=43700
+2026-04-25 19:08:51  Port 8766 OK (nasluch).
+2026-04-25 19:08:51  Gotowe. Otwieram przegladarke.
+2026-04-25 19:10:16  === start_mvp_servers Root=d:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 19:10:16  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 19:10:16  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 19:10:16  Startuje local_offer_api.py na 8766
+2026-04-25 19:10:16  API PID=47172
+2026-04-25 19:10:17  Port 8766 OK (nasluch).
+2026-04-25 19:10:17  Gotowe. Otwieram przegladarke.
+2026-04-25 19:11:57  === start_mvp_servers Root=d:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 19:11:57  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 19:11:57  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 19:11:57  Port 8766 juz otwarty - pomijam start API.
+2026-04-25 19:11:57  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 19:11:57  SMOKE: sprawdzam API 8766 health...
+2026-04-25 19:11:57  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 19:11:57  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 20:37:22  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 20:37:22  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 20:37:22  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 20:37:22  Port 8766 juz otwarty - pomijam start API.
+2026-04-25 20:37:22  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 20:37:22  SMOKE: sprawdzam API 8766 health...
+2026-04-25 20:37:22  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 20:37:22  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 20:46:53  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 20:46:53  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 20:46:53  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 20:46:53  Port 8766 juz otwarty - pomijam start API.
+2026-04-25 20:46:53  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 20:46:53  SMOKE: sprawdzam API 8766 health...
+2026-04-25 20:46:53  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 20:46:53  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 20:53:51  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 20:53:51  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 20:53:51  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 20:53:51  Port 8766 juz otwarty - pomijam start API.
+2026-04-25 20:53:51  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 20:53:51  SMOKE: sprawdzam API 8766 health...
+2026-04-25 20:53:51  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 20:53:51  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 21:05:56  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 21:05:56  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 21:05:56  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 21:05:56  Port 8766 juz otwarty - pomijam start API.
+2026-04-25 21:05:56  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 21:05:56  SMOKE: sprawdzam API 8766 health...
+2026-04-25 21:05:56  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 21:05:56  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 21:10:06  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 21:10:06  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 21:10:06  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 21:10:08  Port 8766 zajety przez stare local_offer_api (PID=50272). Restart procesu.
+2026-04-25 21:10:08  Startuje local_offer_api.py na 8766
+2026-04-25 21:10:08  API PID=50216
+2026-04-25 21:10:09  Port 8766 OK (nasluch).
+2026-04-25 21:10:09  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 21:10:09  SMOKE: sprawdzam API 8766 health...
+2026-04-25 21:10:09  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 21:10:09  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 21:11:34  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 21:11:35  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 21:11:35  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 21:11:36  Port 8766 zajety przez stare local_offer_api (PID=48136). Restart procesu.
+2026-04-25 21:11:37  Startuje local_offer_api.py na 8766
+2026-04-25 21:11:37  API PID=51424
+2026-04-25 21:11:37  Port 8766 OK (nasluch).
+2026-04-25 21:11:37  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 21:11:37  SMOKE: sprawdzam API 8766 health...
+2026-04-25 21:11:38  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 21:11:38  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 21:18:06  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 21:18:06  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 21:18:06  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 21:18:08  Port 8766 zajety przez stare local_offer_api (PID=38608). Restart procesu.
+2026-04-25 21:18:08  Startuje local_offer_api.py na 8766
+2026-04-25 21:18:08  API PID=7188
+2026-04-25 21:18:09  Port 8766 OK (nasluch).
+2026-04-25 21:18:09  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 21:18:09  SMOKE: sprawdzam API 8766 health...
+2026-04-25 21:18:09  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 21:18:09  Gotowe po smoke testach. Otwieram przegladarke.
+2026-04-25 21:21:44  === start_mvp_servers Root=D:\Cursor_Agent\sprzedaz_przedmiotow
+2026-04-25 21:21:44  Python: C:\Users\cewue\AppData\Local\Microsoft\WindowsApps\python.exe PrefixArgs=
+2026-04-25 21:21:44  Port 8765 juz otwarty - pomijam start http.server.
+2026-04-25 21:21:45  Port 8766 zajety przez stare local_offer_api (PID=40296). Restart procesu.
+2026-04-25 21:21:45  Startuje local_offer_api.py na 8766
+2026-04-25 21:21:45  API PID=45128
+2026-04-25 21:21:46  Port 8766 OK (nasluch).
+2026-04-25 21:21:46  SMOKE: sprawdzam HTTP 8765...
+2026-04-25 21:21:46  SMOKE: sprawdzam API 8766 health...
+2026-04-25 21:21:46  SMOKE PASS: 8765 i 8766 gotowe.
+2026-04-25 21:21:46  Gotowe po smoke testach. Otwieram przegladarke.
